@@ -1,3 +1,10 @@
-Welcome to the Class Projects 1 wiki!
+# Welcome to the Class Projects 1 wiki!
 
-It's a little empty here for now, but this will be solved soon!
+**The purpose of this Wiki is to have information about this repository and its projects on a more detailed scale.**
+**Here you'll find documentation abou each project, how they were thought, the logic behind then and how it got coded**
+
+The Wiki is divided in two main sections:
+1. Info about the repository, how it's built, future plans and how everything works in the repository
+2. Documentation of each project, they logic, function usage and coding manuvers and behavior
+
+
