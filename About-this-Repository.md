@@ -1,4 +1,4 @@
-# Class Projects Batch 1 - About this Repository
+# About this Repository
 
 ## About
 This repository was created because my professor told us to do some game in our language of preference. I took the challenge to make all of them in the way I would like them to be ~~and don't be lazy~~ 
