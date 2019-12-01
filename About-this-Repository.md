@@ -14,7 +14,7 @@ Any Special thanks to certain people are in the code, being showed in the execut
 To have a resume of everything about this repository the README.md is great way to know the basic and how the projects works in a basic matter
 
 ## **Contents of This Page**
-1. Coding Standards of this Repository
+1. [Coding Standars of This Repository](https://github.com/FlyingWolFox/Class-Projects-1/wiki/About-this-Repository#coding-standards-of-this-repository)
 2. General Compatibility with Plataforms and Compilers
 3. How Issues are Handled
 4. How the Project is Handled
