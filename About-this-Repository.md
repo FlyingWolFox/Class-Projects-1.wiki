@@ -1,4 +1,4 @@
-# Class Projects Batch 1
+# Class Projects Batch 1 - About this Repository
 
 ## About
 This repository was created because my professor told us to do some game in our language of preference. I took the challenge to make all of them in the way I would like them to be ~~and don't be lazy~~ 
@@ -12,6 +12,13 @@ This repository is under the MIT licence. All the code here is free to use and m
 Any Special thanks to certain people are in the code, being showed in the execution, and in the project sections in the Wiki
 
 To have a resume of everything about this repository the README.md is great way to know the basic and how the projects works in a basic matter
+
+## **Contents of This Page**
+1. Coding Standards of this Repository
+2. General Compatibility with Plataforms and Compilers
+3. How Issues are Handled
+4. How the Project is Handled
+5. About the Projects Pages
 
 ## Coding Standards of this Repository
 To do
