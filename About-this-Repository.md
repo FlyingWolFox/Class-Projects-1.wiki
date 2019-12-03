@@ -1,7 +1,7 @@
 # About this Repository
 
 ## About
-This repository was created because my professor told us to do some game in our language of preference. I took the challenge to make all of them in the way I would like them to be ~~and don't be lazy~~ 
+This repository was created because my professor told us to do some game in our language of preference. I took the challenge to make all of them in the way I would like them to be ~~and not be lazy~~ 
 
 This repository and most of it operation is done using Visual Studio Community 2019, this is the reason that the repository look a little different. I'll try to create a make file and support othe compilers, like gcc, but , for now, the only compiler that I know that will work 100% sure is cl.exe using the Visual Studio IDE.
 
